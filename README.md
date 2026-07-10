@@ -125,3 +125,7 @@ Built by [@Abdullah4AI](https://x.com/Abdullah4AI)
 ## License
 
 MIT
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/abdullah4ai/mckinsey-research.svg)](https://skill-history.com/abdullah4ai/mckinsey-research)
